@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /dont-on-ne-parle-pas/
+Disallow: /portes/
+
+Sitemap: https://td0x2a.eu/sitemap.xml
