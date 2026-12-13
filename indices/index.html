@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indices. T.D.0x2A</title>
+<meta name="description" content="Indices de secours pour la piste du livre, en trois crans à ouvrir soi-même.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0c0d">
+<link rel="canonical" href="https://td0x2a.eu/indices/">
+<meta property="og:title" content="Indices. T.D.0x2A">
+<meta property="og:description" content="Indices de secours pour la piste du livre, en trois crans à ouvrir soi-même.">
+<meta property="og:image" content="https://td0x2a.eu/couverture.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<!-- Vous lisez le source. Bon réflexe : le livre en demande autant, il contient plus que ce qu'il affiche.
+     La porte n'est pas dans cette page. -->
+<a class="visually-hidden" href="#contenu">Aller au contenu</a>
+<header class="container tete">
+  <a class="sig" href="/" translate="no">T.D.0x2A</a>
+  <nav aria-label="Navigation"><a href="/#livre">le livre</a><a href="/#sommaire">sommaire</a><a href="/indices/" aria-current="page">indices</a><a href="/en/hints/" hreflang="en" lang="en">English</a></nav>
+</header>
+<main id="contenu" class="container" tabindex="-1">
+<article class="texte">
+<h1>Indices</h1>
+<p>Le livre contient une piste. Elle se résout avec le livre seul, et sa table des caractères. Si vous restez bloqué, chaque étape a ici trois crans ⁠: où regarder, comment lire, puis la réponse. Ouvrez-en le moins possible.</p>
+<h2>Fragment de v0.1</h2>
+<details><summary>Orientation</summary><p>Chapitre <code>0x01</code>. Le fragment est dans le texte, pas dans le schéma. Cherchez un nombre que rien n’obligeait à écrire.</p></details>
+<details><summary>Méthode</summary><p>Un exemple inventé y compte des pommes. Le nombre est en police de code et ne commence pas par <code>0x</code> ⁠: c’est du décimal. Cherchez-le dans la table des caractères, en annexe.</p></details>
+<details><summary>Solution</summary><p><code>118</code>, lu en décimal, donne la lettre <code>v</code>.</p></details>
+<h2>Fragment de v0.2</h2>
+<details><summary>Orientation</summary><p>Chapitre <code>0x08</code>. Le texte explique ce qu’est un bit, et donne un exemple.</p></details>
+<details><summary>Méthode</summary><p>L’exemple compte dix bits, soit deux de trop pour un caractère. Le mode d’emploi de la table dit lesquels garder ⁠: les huit derniers.</p></details>
+<details><summary>Solution</summary><p><code>0000110001</code> devient <code>00110001</code> ⁠: le chiffre <code>1</code>.</p></details>
+<h2>Fragment de v0.3</h2>
+<details><summary>Orientation</summary><p>Chapitre <code>0x11</code>. Un calcul en jours, avec une part qui ne s’accélère pas.</p></details>
+<details><summary>Méthode</summary><p>Un seul nombre de ce calcul est écrit en police de code, la première fois qu’il paraît. C’est du décimal.</p></details>
+<details><summary>Solution</summary><p><code>46</code> donne le point ⁠: <code>.</code></p></details>
+<h2>Fragment de v0.4</h2>
+<details><summary>Orientation</summary><p>Chapitre <code>0x18</code>. Regardez ce qui ferme la partie, après le texte.</p></details>
+<details><summary>Méthode</summary><p>Les notes de version se terminent par un identifiant. Il commence par <code>0x</code> ⁠: c’est de l’hexadécimal.</p></details>
+<details><summary>Solution</summary><p><code>0x30</code> donne le chiffre <code>0</code>.</p></details>
+<h2>Fragment de v0.5</h2>
+<details><summary>Orientation</summary><p>Chapitre <code>0x19</code>. Cette fois, le fragment est dans un schéma ⁠: deux cercles qui se recouvrent.</p></details>
+<details><summary>Méthode</summary><p>Dans l’ombre, à gauche du recouvrement, huit chiffres minuscules. Rien que des 0 ⁠et des 1 ⁠: du binaire.</p></details>
+<details><summary>Solution</summary><p><code>00101101</code> donne le trait d’union ⁠: <code>-</code></p></details>
+<h2>Fragment de v0.6</h2>
+<details><summary>Orientation</summary><p>Chapitre <code>0x22</code>. Encore un schéma ⁠: la forêt mesurée et le réseau imaginé.</p></details>
+<details><summary>Méthode</summary><p>Sur le filament le plus profond, huit nœuds, pleins ou vides. Plein vaut 1, vide vaut 0, de gauche à droite. La petite image qui précède le schéma du chapitre <code>0x01</code> montre la règle.</p></details>
+<details><summary>Solution</summary><p>Les nœuds donnent <code>01110010</code> ⁠: la lettre <code>r</code>.</p></details>
+<h2>Fragment de v1.0</h2>
+<details><summary>Orientation</summary><p>Chapitre <code>0x29</code>. Les toutes dernières lignes.</p></details>
+<details><summary>Méthode</summary><p>Le bloc final porte un identifiant de commit, en hexadécimal.</p></details>
+<details><summary>Solution</summary><p><code>0x63</code> donne la lettre <code>c</code>.</p></details>
+<h2>Assembler</h2>
+<details><summary>Orientation</summary><p>Sept parties, sept caractères. Un par version.</p></details>
+<details><summary>Méthode</summary><p>Rangez-les dans l’ordre des versions, de <code>v0.1</code> à <code>v1.0</code>. Le colophon imprime le début de l’empreinte du résultat ⁠: le glossaire dit ce qu’est une empreinte, et n’importe quel outil <code>sha256</code> vous dira si vous tenez le bon texte.</p></details>
+<details><summary>Solution</summary><p>Ce que vous obtenez est un chemin. Écrivez-le après l’adresse de ce site, derrière une barre oblique. Le trait d’union est le trait ordinaire du clavier.</p></details>
+</article>
+</main>
+<footer class="container pied">
+  <span>T.D.0x2A</span>
+  <span>Ce site ne pose aucun cookie et ne mesure rien.</span>
+</footer>
+
+</body>
+</html>
