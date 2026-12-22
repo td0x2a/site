@@ -19,6 +19,7 @@
   --color-rule: oklch(34% 0.008 250);
   --color-accent: oklch(81% 0.13 150); --color-accent-ink: oklch(15% 0.004 250); --color-focus: oklch(81% 0.13 150);
   --color-minus: oklch(72% 0.15 27);
+  --color-plate: oklch(100% 0 0);   /* fond des schémas du livre */
   --font-display: ui-monospace, Menlo, "SF Mono", "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace;
   --font-body: Charter, "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --radius-card: 2px; --rule-hair: 1px;
@@ -129,6 +130,18 @@ section.bloc { padding-block: 0 var(--section-gap); }
 .texte hr { border: 0; border-top: var(--rule-hair) solid var(--color-rule); margin: var(--space-2xl) 0 var(--space-lg); }
 .texte .langue { font-family: var(--font-display); font-size: var(--text-sm); margin-bottom: var(--space-lg); }
 .texte .num { font-family: var(--font-display); color: var(--color-accent); font-size: var(--text-sm); margin-bottom: var(--space-sm); }
+
+/* chapitre en lecture libre : les schémas gardent le blanc de la page imprimée */
+.texte .extrait { margin-bottom: var(--space-xl); color: var(--color-muted); }
+.texte .schema { margin: var(--space-xl) 0; }
+.texte .schema a { display: block; background: var(--color-plate); border-radius: var(--radius-card); padding: var(--space-md); }
+.texte .schema img { width: 100%; }
+@media (max-width: 40rem) { .texte .schema a { padding: var(--space-2xs); } }
+.texte .sources { margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-md); color: var(--color-muted); }
+.suite-livre { max-width: 44rem; padding-block: var(--space-2xl) var(--section-gap); border-top: var(--rule-hair) solid var(--color-rule); }
+.suite-livre h2 { font-size: var(--text-section); line-height: 1.15; font-weight: 700; letter-spacing: var(--tracking-display); }
+.suite-livre p { margin-top: var(--space-md); font-size: var(--text-lg); color: var(--color-ink-2); }
+.suite-livre .droits { margin-top: var(--space-2xl); font-size: var(--text-md); color: var(--color-muted); }
 
 details { border-top: var(--rule-hair) solid var(--color-rule); }
 details:last-of-type { border-bottom: var(--rule-hair) solid var(--color-rule); }
